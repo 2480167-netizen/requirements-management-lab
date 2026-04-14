@@ -1,0 +1,5 @@
+git commit -m "Added requirements document"
+git commit -m "Created issue for user registration"
+git commit -m "Added labels and priorities"
+git commit -m "Updated requirements based on feedback"
+git commit -m "Improved performance requirement details"
